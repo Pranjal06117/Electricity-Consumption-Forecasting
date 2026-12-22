@@ -1,0 +1,18 @@
+FINAL ELECTRICITY FORECASTING MODEL COMPARISON
+=======================================================
+
+Metric  LSTM_Attention  Naive_Forecast     SARIMA
+   MAE        0.363607        0.381387   0.813162
+   MSE        0.255037        0.347912   1.001831
+  RMSE        0.505012        0.589841   1.000915
+  MAPE       51.684534       44.075560 156.743844
+
+BEST MODEL FOR EACH METRIC
+-----------------------------------
+MAE: LSTM_Attention
+MSE: LSTM_Attention
+RMSE: LSTM_Attention
+MAPE: Naive_Forecast
+
+Note: Lower error values indicate better performance.
+Verify identical test observations and forecast horizons before treating this as a strictly fair comparison.
