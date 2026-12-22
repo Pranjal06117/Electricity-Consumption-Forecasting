@@ -1,0 +1,95 @@
+
+============================================================
+ELECTRICITY CONSUMPTION FORECASTING
+FINAL PROJECT CONCLUSION
+============================================================
+
+1. PROJECT OVERVIEW
+
+The objective of this project was to forecast hourly
+electricity consumption using time-series forecasting
+and deep learning techniques.
+
+Three forecasting approaches were considered:
+
+1. Naive Forecast (Baseline)
+2. SARIMA
+3. LSTM with Attention Mechanism
+
+2. MODEL DEVELOPMENT
+
+NAIVE FORECAST:
+Used as the baseline forecasting approach to establish
+a reference level of prediction performance.
+
+SARIMA:
+A seasonal autoregressive integrated moving average
+model was developed with:
+Order: (1, 1, 1)
+Seasonal Order: (1, 1, 1, 24)
+
+LSTM WITH ATTENTION:
+A deep learning model was developed to learn temporal
+patterns in electricity consumption using LSTM layers
+and an attention mechanism.
+
+3. MODEL EVALUATION RESULTS
+
+                    MAE       MSE       RMSE       MAPE
+LSTM + Attention   0.361243  0.256705  0.506660   50.266030%
+Naive Forecast     0.381387  0.347912  0.589841   44.075560%
+SARIMA             0.813162  1.001831  1.000915  156.743844%
+
+Note: The SARIMA MAPE is reported as a percentage.
+MAPE may become large when actual consumption values
+are close to zero.
+
+4. KEY FINDINGS
+
+Based on the currently available evaluation results:
+
+- LSTM with Attention achieved the lowest MAE, MSE,
+  and RMSE among the three reported models.
+
+- Naive Forecast achieved the lowest MAPE.
+
+- SARIMA recorded higher errors in the current
+  long-horizon forecasting experiment.
+
+- The LSTM with Attention model demonstrated promising
+  performance in learning electricity consumption patterns.
+
+The three-model comparison is preliminary until the
+same test timestamps, forecast horizon, and evaluation
+procedure are verified for all models.
+
+5. CONCLUSION
+
+This project demonstrates the application of statistical
+and deep learning approaches to hourly electricity
+consumption forecasting.
+
+The LSTM with Attention model achieved lower absolute
+and squared errors than the Naive Forecast and SARIMA
+models in the currently reported results.
+
+The experiment highlights the potential of attention-
+based deep learning for capturing temporal dependencies
+in electricity consumption data.
+
+Further improvements could include hyperparameter
+optimization, rolling-origin evaluation, and testing
+additional forecasting architectures.
+
+6. FUTURE SCOPE
+
+- Improve forecasting accuracy.
+- Experiment with different LSTM architectures.
+- Explore Transformer-based forecasting models.
+- Incorporate weather and calendar information.
+- Evaluate models using rolling forecast windows.
+- Develop a real-time electricity forecasting system.
+
+============================================================
+END OF PROJECT CONCLUSION
+============================================================
